@@ -5,6 +5,8 @@ title: プライバシーポリシー / Privacy Policy
 
 # プライバシーポリシー / Privacy Policy
 
+[English version](#english)
+
 **対象アプリ:** PhotoField Simulator（以下「本アプリ」）<br>
 **提供者:** 末次厚裕<br>
 **お問い合わせ:** photofieldsim.support@gmail.com<br>
@@ -134,3 +136,101 @@ Google Play「データセーフティ」）にも記載し、本ポリシーと
 ## 14. お問い合わせ
 
 本ポリシーに関するご質問は photofieldsim.support@gmail.com までご連絡ください。
+
+---
+
+# Privacy Policy (English) {#english}
+
+This is an English translation of the Japanese policy above. If the two differ, the Japanese version prevails.
+
+**App:** PhotoField Simulator ("the App")<br>
+**Provider:** Kosuke Suetsugu (末次厚裕) ("we", "us")<br>
+**Contact:** photofieldsim.support@gmail.com<br>
+**Last updated:** July 29, 2026 (English translation added December 31, 2026)
+
+## 1. Introduction {#en-1}
+
+This policy explains what information the App obtains and how that information is used and managed.
+By using the App, you are deemed to have agreed to the practices described in this policy.
+
+## 2. Our basic approach: photos are processed on your device {#en-2}
+
+The App's core features (depth map estimation, subject matting, face landmark detection, and bokeh and lighting simulation) **all run on your device**.
+
+- **We do not upload or send the photos and images you import, or the results of processing them, to our servers or to any third party.**
+- Processing temporarily uses your device's cache storage, and data that is no longer needed is discarded.
+
+## 3. Handling of face data (face landmarks) {#en-3}
+
+To improve the accuracy of the lighting simulation, the App **temporarily detects, on your device, coordinates that describe the contours and relief of the face (face landmarks)** in the photo you import. This is not intended for face recognition or for identifying individuals. The coordinates are used only as temporary shape information, so that the shadows of the nose and cheeks can be drawn naturally on the photo.
+
+- **Face data collected**: Coordinate data describing the contours and relief of the face (face landmarks), calculated by on-device AI processing. We do not store images of the face itself, and we do not generate or store feature data (templates) that could identify an individual.
+- **Purpose of use**: Used only to draw natural shadows that follow the shape of the face (such as the shadow of the nose) during lighting simulation. It is never used for identification or authentication, profiling, or advertising.
+- **Sharing with third parties**: None. Detection takes place entirely on your device (in an isolated processing area within the App), and the data is never sent to or shared with external servers or third parties.
+- **Storage location and retention period**: Face landmark data is held only temporarily in your device's memory and is never saved to disk or to an external server. It is automatically discarded when you switch to another photo or close the App.
+- **Deletion**: Because the data is not stored permanently, as described above, there is no data that you need to delete.
+
+## 4. Information obtained and purposes of use {#en-4}
+
+| Type of information | Details | Purpose | Sent off the device? |
+|---|---|---|---|
+| Photos and images | Images you select | Bokeh and lighting simulation on your device | No (processed on device) |
+| Face landmark data | Coordinates describing the contours and relief of the face, detected from the photo | Drawing lighting shadows (see [Section 3](#en-3)) | No (processed on device, not stored) |
+| Image metadata (EXIF) | Focal length, f-number, sensor information, subject distance, etc. | Filling in lens settings automatically | No (processed on device) |
+| Purchase information | Whether a purchase was made, transaction identifiers (Pro unlock status) | Providing and restoring in-app purchases | Processed by payment providers (RevenueCat / each store) |
+| Usage data | Events such as screen operations and feature use, information about the device and environment, a device-level identifier (pseudonymous) | Improving features and understanding problems | Sent to our analytics provider (PostHog) |
+| Crash information | Error details, device/OS information, diagnostic information | Detecting and fixing problems | Sent to our monitoring provider (Sentry) |
+
+The App does not require an account and does not directly obtain your name, email address, or similar information.
+
+## 5. Downloading AI models {#en-5}
+
+The AI models used for on-device processing are downloaded to your device from the following third-party CDNs on first use and are then cached on your device. **This communication retrieves model files. It does not send your photos or face data.** However, as with any network communication, these providers may obtain standard information that accompanies a request, such as your IP address.
+
+- jsDelivr / Hugging Face (models for depth estimation and subject matting)
+- Google (MediaPipe face landmark model)
+
+## 6. Third-party services we use {#en-6}
+
+The App uses the following third-party services. Each service obtains and processes the information needed for its own purpose. This may include device and OS information, IP addresses, and device-level identifiers (pseudonymous). Each company handles information according to its own privacy policy. **Face data is not sent to or shared with any of these services.**
+
+- **RevenueCat (in-app purchase management)**: Handles an anonymous app user ID, purchase transaction information, and device and store information in order to process and restore purchases and determine Pro status. / [RevenueCat Privacy](https://www.revenuecat.com/privacy)
+- **PostHog (product analytics)**: Obtains usage events such as screen operations, information about the device and environment, and a device-level identifier (pseudonymous) in order to improve features. We do not use this information to directly identify individuals. / [PostHog Privacy](https://posthog.com/privacy)
+- **Sentry (crash monitoring)**: Obtains error information at the time of a crash, device and OS information, and diagnostic information in order to detect and fix problems. / [Sentry Privacy](https://sentry.io/privacy/)
+- **Apple App Store / Google Play**: Each store handles payment, receipts, and refunds.
+
+For details of the information obtained through these services and how long it is kept, please see each company's privacy policy. We also describe the data we obtain in each store's privacy section (Apple "App Privacy" / Google Play "Data safety") and keep it consistent with this policy.
+
+## 7. Providing data to third parties {#en-7}
+
+We do not sell or provide your information to third parties, except to the extent necessary to provide the services above or where disclosure is requested under applicable law. **As stated in Section 3, face data is not provided to any third party.**
+
+## 8. Data storage and retention {#en-8}
+
+Data processed on your device (images, depth, face landmarks, cache) is kept on the device only for as long as processing requires, and is discarded when the App's cache is cleared or the data is processed again. Data held by third-party services is kept according to each company's policy.
+
+## 9. Your choices and rights {#en-9}
+
+- You can change the App's access to your photo library at any time in your device settings.
+- Analytics and crash information is not sent in configurations where those features are disabled.
+- For inquiries based on the laws of your region (such as the GDPR or Japan's Act on the Protection of Personal Information), please contact us at the address above.
+
+## 10. Children's privacy {#en-10}
+
+The App is intended for a general audience and is not directed primarily at children under 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child may have provided information, please contact us at the address above. We will look into it and take appropriate action, such as deletion. In-app purchases by minors require the consent of a parent or guardian, as set out in the Terms of Use.
+
+## 11. International data transfers {#en-11}
+
+Because we use third-party services, data may be processed outside the country where it was provided (for example, in the United States). **Face data is not included in these transfers because it is not sent to third-party services.**
+
+## 12. Security {#en-12}
+
+We work to protect the information we obtain, but we cannot guarantee the complete security of internet communication or storage.
+
+## 13. Changes to this policy {#en-13}
+
+This policy may be revised as necessary. We will give notice of important changes in the App or on the store.
+
+## 14. Contact {#en-14}
+
+If you have questions about this policy, please contact photofieldsim.support@gmail.com.
